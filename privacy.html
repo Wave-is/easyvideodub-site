@@ -36,15 +36,20 @@
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <ul>
     <li><b>What we access:</b> with your permission (Google OAuth, scope <code>youtube.force-ssl</code>) we read your channel’s
-      name and ID and your videos’ titles, thumbnails, durations and languages, and — only when you click “Publish translations”
-      for a video — add subtitle tracks and translated titles/descriptions to that video of your own channel. They are visible on
-      the video right away. We never upload or delete videos and never change a video’s privacy setting.</li>
+      name and ID and your videos’ titles, thumbnails, durations, languages and privacy status, and — only when you choose
+      “Publish now” or “Save as drafts” for a video and click — add subtitle tracks and translated titles/descriptions to that
+      video of your own channel. With “Publish now” new subtitle tracks are visible to viewers at once; with “Save as drafts”
+      they are drafts that only you see in YouTube Studio. Translated titles and descriptions have no draft on YouTube: on a
+      public or unlisted video we add them only after a separate confirmation. Subtitle tracks we added earlier keep their
+      draft or published state unless you ask us to change it. We never upload or delete videos and never change a video’s
+      privacy setting.</li>
     <li><b>Video and audio:</b> we do not download or store YouTube video or audio. Dubbing uses the video file you upload.</li>
     <li><b>How we use it:</b> only to show your videos in EasyVideoDub, to dub the videos you choose and to publish the results
       you approve to your own channel.</li>
     <li><b>Storage:</b> the OAuth refresh token is encrypted (Google Cloud KMS); access tokens are not stored. Video and channel
       details obtained from the API are
-      kept only while needed for your projects and are deleted or refreshed at least every 30 days.</li>
+      kept only while needed for your projects and are deleted or refreshed at least every 30 days. A video’s privacy status
+      is read from YouTube when it is shown and is not stored.</li>
     <li><b>Sharing:</b> we do not sell, rent or share YouTube data with third parties: not with advertisers, data brokers,
       lenders or anyone else. The only exceptions: the title and description of a video you ask us to translate are sent to
       Google’s Gemini API (paid service; Google does not use this data to train its models) to produce the translations you
@@ -70,7 +75,7 @@
       that need it and to the company’s administrator account.</li>
     <li><b>Retention and deletion:</b> API data is refreshed or deleted at least every 30 days and deleted at once when you
       disconnect the channel; the OAuth token is revoked at Google and deleted at once when you disconnect; on a request
-      to delete your account we delete your account and all its data within 30 days.</li>
+      to delete your account we revoke our YouTube access at once and delete your account and all its data within 7 days.</li>
   </ul>
   <p><b>Limited Use.</b> EasyVideoDub’s use and transfer of information received from Google APIs to any other app will adhere
     to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
@@ -81,8 +86,30 @@
     <li>Source videos are deleted after the order is delivered; finished audio tracks and subtitles are kept for at least 30 days
       so you can download them again, then deleted unless you ask us to keep them.</li>
     <li>Your voice recordings and voice copy are deleted at once when you click “Delete my voice”; finished dubs stay.</li>
-    <li>You can ask us to delete your account and all data: <a href="mailto:founder@easyvideodub.com">founder@easyvideodub.com</a>.</li>
+    <li>You can delete your account in EasyVideoDub (Account → Delete my account) or ask us by email:
+      <a href="mailto:founder@easyvideodub.com">founder@easyvideodub.com</a>. We revoke our YouTube access at once and delete
+      the account and all its data within 7 days. Payment records are kept for as long as accounting law requires.</li>
   </ul>
+
+  <h2>Cookies and similar technologies</h2>
+  <p>EasyVideoDub stores and reads a small amount of information on your device and in your browser. We do this only to run
+    the service; we do not use advertising cookies, analytics cookies or third-party trackers.</p>
+  <ul>
+    <li><b>Language cookies</b> (first party): <code>evd_locale_mode</code> and <code>evd_locale</code> remember the site
+      language you chose. They last up to 12 months.</li>
+    <li><b>Interface preference</b> (browser local storage): <code>evd.uiMode.&lt;account&gt;</code> remembers whether you use
+      the Simple or Advanced editor.</li>
+    <li><b>Sign-in session</b> (browser storage, set by Google Firebase Authentication): keeps you signed in until you sign
+      out.</li>
+    <li><b>Payments</b> (third party): when you open checkout, Paddle (our merchant of record) loads its checkout and may place
+      or read its own cookies or similar technology on your device, as described in
+      <a href="https://www.paddle.com/legal/privacy">Paddle’s privacy policy</a>.</li>
+    <li><b>Chrome extension</b> (optional): if you install the EasyVideoDub extension, it keeps your EasyVideoDub connection
+      and your last chosen languages in the extension’s local storage on your computer.</li>
+  </ul>
+  <p>These are all strictly necessary for the features you use, so we do not ask for separate consent. You can delete or
+    block cookies and site data in your browser settings; the site will then forget your language choice and sign you out.
+    Removing the extension deletes its storage.</p>
 
   <h2>Processors</h2>
   <p>Google Cloud (hosting, storage, Vertex AI and Gemini for speech recognition, translation and speech), Google Firebase
@@ -91,7 +118,7 @@
   <h2>AI-generated content</h2>
   <p>Dubbed audio is generated with AI; the audio files we deliver are marked as AI-generated.</p>
 
-  <p>Last updated: 27 October 2026.</p>
+  <p>Last updated: 2 December 2026.</p>
 </div>
 </body>
 </html>
